@@ -1,1 +1,14 @@
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/Screenshot_1.jpg)
+# Descripción del Proyecto Scan Radiation:
+
+Con este proyecto, se pretende detectar anomalias en la potencia de emisión de las frecuencias Ionizantes y No ionizantes, en un primer estádio y a la espera de que nos llegue el hardware de sensores necesario para poder medir la radiación No ionizante (4G y 5G), hemos decidido comenzar con la implementación de la radiación Ionizante de la que si disponemos de momento del hardware necesario.
+
+La Radiación Ionizante detectada, es la comprendida por las frecuencias Gamma y Beta, y la medida obtenida aparece reflejada en unidades de micro-Sieverts.
+
+https://es.wikipedia.org/wiki/Sievert
+
+## Hardware Necesario
+•	Arduino Uno (o compatible)
+•	W5100 Ethernet Shield
+•	Detector de Radiación Contador Geiger con tubo Miller
+•	Semáforo de Leds
