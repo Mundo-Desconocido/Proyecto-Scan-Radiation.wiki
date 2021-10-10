@@ -15,5 +15,6 @@ https://es.wikipedia.org/wiki/Sievert
 •	Detector de Radiación Contador Geiger con tubo Miller
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/geig.jpg)
 •	Semáforo de Leds
+
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/sem.jpg)
 
