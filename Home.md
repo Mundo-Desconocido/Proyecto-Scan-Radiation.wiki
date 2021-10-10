@@ -1,3 +1,4 @@
+Nota preliminar: estamos terminando la wiki para hacer el hardware, esperamos en unos pocos días tenerla completa, gracias por vuestra paciencia
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/Screenshot_1.jpg)
 # Descripción del Proyecto Scan Radiation:
 
