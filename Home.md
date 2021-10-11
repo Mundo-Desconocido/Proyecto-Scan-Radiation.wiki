@@ -27,3 +27,6 @@ https://es.wikipedia.org/wiki/Sievert
 
 CONEXIONES:
 
+1.- Colocar el Shield de Ethernet sobre arduino (asegurarse de hacerlo bien)
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/01.jpg)
