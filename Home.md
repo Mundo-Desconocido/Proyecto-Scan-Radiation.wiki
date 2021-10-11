@@ -53,6 +53,11 @@ CONEXIONES:
 
 ## 9. - Cargar el Software en el Arduino y comprobar con la consola que todo funciona correctamente
 
-Notas sobre el cálculo de conversión de los clicks del contador geiger a uSv/h
+### NOTAS ADICIONALES
+
+## A.-Notas sobre el cálculo de conversión de los clicks del contador geiger a uSv/h
 Para efectuar el adecuado cálculo sobre el tubo del contador, hemos utilizado esta referencia que equivale al tubo utilizado
 [https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/](https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/)
+
+## B.- Es recomendable instalar todo el conjunto en una caja estanca manteniendo el tubo del contador en posición vertical alejada de cualquier fuente de emisión de radiación como ciertos minerales, telas o utensilios radiantes, las antenas de telefonía y los teléfonos móviles asi como cualquier otro emisro de RF o EMF (radiaciones NO ionizantes) NO afectan a las mediciones
+
