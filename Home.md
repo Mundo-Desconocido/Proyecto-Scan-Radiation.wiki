@@ -85,7 +85,12 @@ Manteniendo el tubo del contador en posición vertical alejada de cualquier fuen
 ## D.- ¿Qué significan todos los leds apagados?
 El sistema no esta conectado y está reintentando la conexión, en el momento que se enciende cualquier led de los semáforos, es indicativo de que la conexión se ha establecido
 
+## E.- Ejemplo de funcionamiento.
+[https://www.mundodesconocido.es/radiacion-ionizante-zona-noroeste-de-espana_post/](https://www.mundodesconocido.es/radiacion-ionizante-zona-noroeste-de-espana_post/)
 
+## F.- Convertir los datos de la base de datos a gráfica.
+Podéis utilizar esta aplicación gratuita que convierte los datos de SQL a un gráfico en tiempo real.
+[https://dashboardbuilder.net](https://dashboardbuilder.net)
 
 
 
