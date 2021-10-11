@@ -51,7 +51,11 @@ CONEXIONES:
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/05.jpg)
 
-## 9. - Cargar el Software en el Arduino y comprobar con la consola que todo funciona correctamente
+## 9.- La Estructura de la base de datos, debe quedar de la siguiente forma:
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/06.jpg)
+
+## 10. - Cargar el Software en el Arduino y comprobar con la consola que todo funciona correctamente
 
 ### NOTAS ADICIONALES
 
@@ -59,5 +63,22 @@ CONEXIONES:
 Para efectuar el adecuado cálculo sobre el tubo del contador, hemos utilizado esta referencia que equivale al tubo utilizado
 [https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/](https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/)
 
-## B.- Es recomendable instalar todo el conjunto en una caja estanca manteniendo el tubo del contador en posición vertical alejada de cualquier fuente de emisión de radiación como ciertos minerales, telas o utensilios radiantes, las antenas de telefonía y los teléfonos móviles asi como cualquier otro emisro de RF o EMF (radiaciones NO ionizantes) NO afectan a las mediciones
+## B.- Es recomendable instalar todo el conjunto en una caja estanca
+Manteniendo el tubo del contador en posición vertical alejada de cualquier fuente de emisión de radiación como ciertos minerales, telas o utensilios radiantes, las antenas de telefonía y los teléfonos móviles asi como cualquier otro emisro de RF o EMF (radiaciones NO ionizantes) NO afectan a las mediciones.
+## C.- Los Semáforos y su significado
+
+// 2 leds verdes Muy Seguro
+/ 1 leds Verde Seguro
+/ 1 leds Amarillo Leve
+// 2 leds Amarillos Alto
+/ 1 leds Rojo Muy Alto
+// 2 leds Rojos Peligro
+/// 3 leds rojos y amarillos Alto Peligro
+
+## D.- ¿Qué significan todos los leds apagados?
+     El sistema no esta conectado y está reintentando la conexión, en el momento que se enciende cualquier led de los semáforos, es indicativo de que la conexión se ha establecido
+
+
+
+
 
