@@ -77,7 +77,7 @@ Manteniendo el tubo del contador en posición vertical alejada de cualquier fuen
 /// 3 leds rojos y amarillos Alto Peligro
 
 ## D.- ¿Qué significan todos los leds apagados?
-     El sistema no esta conectado y está reintentando la conexión, en el momento que se enciende cualquier led de los semáforos, es indicativo de que la conexión se ha establecido
+El sistema no esta conectado y está reintentando la conexión, en el momento que se enciende cualquier led de los semáforos, es indicativo de que la conexión se ha establecido
 
 
 
