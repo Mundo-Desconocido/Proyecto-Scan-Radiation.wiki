@@ -10,11 +10,11 @@ https://es.wikipedia.org/wiki/Sievert
 
 ## Hardware Necesario
 •	Arduino Uno (o compatible)
-![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/119620-01-z.jpg)
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/119620-01-z-e1633937349923.jpg)
 •	W5100 Ethernet Shield
-![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/71s-nMl9b5L._SL1500_.jpg)
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/71s-nMl9b5L._SL1500_-e1633937340382.jpg)
 •	Detector de Radiación Contador Geiger con tubo Miller
-![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/geig.jpg)
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/geig-e1633937284114.jpg)
 •	dos Semáforo de Leds
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/sem-e1633937197908.jpg)
