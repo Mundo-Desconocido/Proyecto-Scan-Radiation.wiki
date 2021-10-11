@@ -30,3 +30,8 @@ CONEXIONES:
 1.- Colocar el Shield de Ethernet sobre arduino (asegurarse de hacerlo bien)
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/01.jpg)
+
+2.- Conectamos el Contador Geiger al Shield Ethernet de la forma indicada abajo
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/02.jpg)
+
