@@ -17,6 +17,6 @@ https://es.wikipedia.org/wiki/Sievert
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/geig.jpg)
 •	dos Semáforo de Leds
 
-![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/sem.jpg)
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/sem-e1633937197908.jpg)
 
 
