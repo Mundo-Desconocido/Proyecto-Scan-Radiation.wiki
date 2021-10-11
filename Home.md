@@ -69,11 +69,17 @@ Manteniendo el tubo del contador en posición vertical alejada de cualquier fuen
 ## C.- Los Semáforos y su significado
 
 // 2 leds verdes Muy Seguro
+
 / 1 leds Verde Seguro
+
 / 1 leds Amarillo Leve
+
 // 2 leds Amarillos Alto
+
 / 1 leds Rojo Muy Alto
+
 // 2 leds Rojos Peligro
+
 /// 3 leds rojos y amarillos Alto Peligro
 
 ## D.- ¿Qué significan todos los leds apagados?
