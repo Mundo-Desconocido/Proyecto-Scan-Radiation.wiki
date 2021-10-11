@@ -39,3 +39,9 @@ CONEXIONES:
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/03.jpg)
 
+## 4.- Conectamos una fuente de alimentación apropiada (por USB o por la toma de Corriente del Arduino)
+## 5.- Conectamos con un cable ethernet el escudo a un router
+## 6.- finalmente debe quedar algo parecido a esto:
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/04.jpg)
+
