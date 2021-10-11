@@ -40,13 +40,14 @@ CONEXIONES:
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/03.jpg)
 
 ## 4.- Conectamos una fuente de alimentación apropiada (por USB o por la toma de Corriente del Arduino)
-## 5.- Conectamos con un cable ethernet el escudo a un router
+## 5.- Conectamos con un cable ethernet del escudo a un router
 ## 6.- finalmente debe quedar algo parecido a esto:
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/04.jpg)
 
 ## 7.- Creamos una base de datos en un servidor
-     Yo utilizo www.remotemysql.com con la versión gratuita es suficiente y permite la entrada de datos externa
+Yo utilizo [www.remotemysql.com](https://www.remotemysql.com) con la versión gratuita es suficiente y permite la entrada de datos externa
+
 ## 8.- Incorporamos los datos de acceso del software como indico abajo
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/05.jpg)
