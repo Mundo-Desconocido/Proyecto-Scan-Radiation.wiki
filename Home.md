@@ -27,15 +27,15 @@ https://es.wikipedia.org/wiki/Sievert
 
 CONEXIONES:
 
-1.- Colocar el Shield de Ethernet sobre arduino (asegurarse de hacerlo bien)
+## 1.- ## Colocar el Shield de Ethernet sobre arduino (asegurarse de hacerlo bien)
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/01.jpg)
 
-2.- Conectamos el Contador Geiger al Shield Ethernet de la forma indicada abajo
+## 2.- Conectamos el Contador Geiger al Shield Ethernet de la forma indicada abajo
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/02.jpg)
 
-3.- Conectamos los dos semáforos de la siguiente manera
+## 3.- Conectamos los dos semáforos de la siguiente manera
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/03.jpg)
 
