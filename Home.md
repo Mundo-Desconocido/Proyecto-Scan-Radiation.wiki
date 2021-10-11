@@ -45,3 +45,14 @@ CONEXIONES:
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/04.jpg)
 
+## 7.- Creamos una base de datos en un servidor
+     Yo utilizo www.remotemysql.com con la versión gratuita es suficiente y permite la entrada de datos externa
+## 8.- Incorporamos los datos de acceso del software como indico abajo
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/05.jpg)
+
+## 9. - Cargar el Software en el Arduino y comprobar con la consola que todo funciona correctamente
+
+Notas sobre el cálculo de conversión de los clicks del contador geiger a uSv/h
+Para efectuar el adecuado cálculo sobre el tubo del contador, hemos utilizado esta referencia que equivale al tubo utilizado
+[https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/](https://www.pocketmagic.net/tube-sbm-20-%D1%81%D0%B1%D0%BC-20-geiger-tube/)
