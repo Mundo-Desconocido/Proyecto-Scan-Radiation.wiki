@@ -35,3 +35,7 @@ CONEXIONES:
 
 ![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/02.jpg)
 
+3.- Conectamos los dos semáforos de la siguiente manera
+
+![](https://www.mundodesconocido.es/wp-content/uploads/2021/10/03.jpg)
+
